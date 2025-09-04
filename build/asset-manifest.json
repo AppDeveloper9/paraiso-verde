@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/paraiso-verde/static/css/main.b3a056dc.css",
+    "main.js": "/paraiso-verde/static/js/main.bbf44fb0.js",
+    "index.html": "/paraiso-verde/index.html",
+    "main.b3a056dc.css.map": "/paraiso-verde/static/css/main.b3a056dc.css.map",
+    "main.bbf44fb0.js.map": "/paraiso-verde/static/js/main.bbf44fb0.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b3a056dc.css",
+    "static/js/main.bbf44fb0.js"
+  ]
+}
